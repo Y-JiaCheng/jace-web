@@ -1,0 +1,38 @@
+export default [
+  {
+    id: 'dept001',
+    name: 'IT Department',
+    manager: 'Alice Wonderland',
+    location: 'Building A, Floor 3',
+    employeeCount: 25,
+    status: 'active',
+    createdAt: '2023-05-10T09:00:00Z',
+  },
+  {
+    id: 'dept002',
+    name: 'Marketing Department',
+    manager: 'Bob The Builder',
+    location: 'Building B, Floor 1',
+    employeeCount: 15,
+    status: 'active',
+    createdAt: '2023-06-15T10:30:00Z',
+  },
+  {
+    id: 'dept003',
+    name: 'Sales Department',
+    manager: 'Charlie Brown',
+    location: 'Building A, Floor 2',
+    employeeCount: 30,
+    status: 'active',
+    createdAt: '2023-04-20T11:45:00Z',
+  },
+  {
+    id: 'dept004',
+    name: 'Human Resources',
+    manager: 'Diana Prince',
+    location: 'Building C, Floor 1',
+    employeeCount: 10,
+    status: 'active',
+    createdAt: '2023-03-01T14:00:00Z',
+  },
+];
