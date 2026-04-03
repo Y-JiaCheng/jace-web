@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head><title>URL 参数查看器</title></head>
+<body>
+  <h2>当前 URL 参数：</h2>
+  <ul id="params"></ul>
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const list = document.getElementById('params');
+    for (const [key, value] of urlParams) {
+      const li = document.createElement('li');
+      li.textContent = `${key} = ${value}`;
+      list.appendChild(li);
+    }
+  </script>
+</body>
+</html>
